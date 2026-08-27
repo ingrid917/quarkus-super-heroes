@@ -1,0 +1,68 @@
+{
+  "summary": {
+    "changedContracts": 1,
+    "breakingChanges": 4,
+    "additions": 0,
+    "discoveredConsumerCalls": 5,
+    "impactedConsumers": 0
+  },
+  "dependencies": [
+    {
+      "consumer": "rest-fights",
+      "sourceFile": "rest-fights/src/main/java/io/quarkus/sample/superheroes/fight/client/HeroRestClient.java",
+      "javaType": "HeroRestClient",
+      "javaMethod": "findRandomHero",
+      "configKey": "hero-client",
+      "targetUrl": "stork://hero-service",
+      "method": "GET",
+      "path": "/api/heroes/random",
+      "confidence": "HIGH"
+    },
+    {
+      "consumer": "rest-fights",
+      "sourceFile": "rest-fights/src/main/java/io/quarkus/sample/superheroes/fight/client/HeroRestClient.java",
+      "javaType": "HeroRestClient",
+      "javaMethod": "hello",
+      "configKey": "hero-client",
+      "targetUrl": "stork://hero-service",
+      "method": "GET",
+      "path": "/api/heroes/hello",
+      "confidence": "HIGH"
+    },
+    {
+      "consumer": "rest-fights",
+      "sourceFile": "rest-fights/src/main/java/io/quarkus/sample/superheroes/fight/client/NarrationClient.java",
+      "javaType": "NarrationClient",
+      "javaMethod": "generateImageFromNarration",
+      "configKey": "narration-client",
+      "targetUrl": "stork://narration-service",
+      "method": "POST",
+      "path": "/api/narration/image",
+      "confidence": "HIGH"
+    },
+    {
+      "consumer": "rest-fights",
+      "sourceFile": "rest-fights/src/main/java/io/quarkus/sample/superheroes/fight/client/NarrationClient.java",
+      "javaType": "NarrationClient",
+      "javaMethod": "hello",
+      "configKey": "narration-client",
+      "targetUrl": "stork://narration-service",
+      "method": "GET",
+      "path": "/api/narration/hello",
+      "confidence": "HIGH"
+    },
+    {
+      "consumer": "rest-fights",
+      "sourceFile": "rest-fights/src/main/java/io/quarkus/sample/superheroes/fight/client/NarrationClient.java",
+      "javaType": "NarrationClient",
+      "javaMethod": "narrate",
+      "configKey": "narration-client",
+      "targetUrl": "stork://narration-service",
+      "method": "POST",
+      "path": "/api/narration",
+      "confidence": "HIGH"
+    }
+  ],
+  "impacts": [
+  ]
+}
